@@ -1,30 +1,49 @@
-# Vehicle Three View Simulator
+# 车辆三视图尺寸模拟器
 
-React + TypeScript + Tailwind CSS + Three.js prototype for a concept SUV interior layout.
+这是一个用于车辆设计课程作业的简单尺寸计算与空间模拟网站。项目制作于 2026 年 5 月，主要用于在概念车 / SUV 内饰方案设计过程中，快速验证座椅、共享桌板与车身包络之间的尺寸关系。
 
-## Views
+## 项目目的
 
-- Route 1: top view seat rotation and shared-table movement.
-- Route 2: side view with vehicle, seat, and ergonomic angle annotations.
-- Route 3: transparent 3D vehicle volume with seats, shared table, guide rail, and occupied zones.
+- 课程属性：车辆设计课程作业。
+- 设计目标：辅助课程方案中的车内空间布局推敲，尤其是可旋转座椅、共享桌板和车身外包络之间的关系。
+- 使用场景：在方案早期用可视化方式检查座椅旋转范围、桌板前后移动行程、人体工学角度和 3D 空间占用。
+- 说明：本项目是课程阶段的设计辅助原型，并非量产工程校核工具。
 
-## Baseline Dimensions
+## 功能视图
 
-- Vehicle: 4500 x 2400 x 1900 mm.
-- Seat: 620 x 920 x 1250 mm.
-- Shared table: 620 x 700 x 700 mm.
-- Seat rotation center: seat centerline, 360 mm from rear edge and 560 mm from front edge.
+- 路由 1：顶视图，用于观察座椅平面旋转、共享桌板前后移动和旋转覆盖区。
+- 路由 2：侧视图，用于查看整车长宽高、座椅侧向人体工学角度和高度包络。
+- 路由 3：3D 空间视图，用半透明车身体块展示座椅、共享桌板、导轨和旋转占用范围。
 
-## Development
+## 基准尺寸
+
+- 整车：4500 x 2400 x 1900 mm。
+- 座椅：620 x 920 x 1250 mm。
+- 共享桌板：620 x 700 x 700 mm。
+- 座椅旋转中心：位于座椅中心线，距座椅后缘 360 mm，距座椅前缘 560 mm。
+
+## 技术栈
+
+- React
+- TypeScript
+- Tailwind CSS
+- Three.js
+- Vite
+
+## 本地运行
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Build
+## 构建与检查
 
 ```bash
 npm run lint
 npm run build
 ```
+
+## 部署
+
+仓库包含 GitHub Pages 自动部署工作流。推送到 `main` 分支后，会执行依赖安装、代码检查、项目构建并发布到 GitHub Pages。
